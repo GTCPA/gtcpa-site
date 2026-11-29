@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#06152d">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Local businesses GTCPA recommends and cross-promotes across the New York metro area, Palm Beach County and downtown Chicago.">
+<title>Local partners | Garrett Tedeman, CPA LLC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+/* Page-only additions. Everything else comes from site.css. */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{font:600 1rem var(--sans);color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:999px;padding:8px 16px;cursor:pointer}
+.chip:hover{border-color:var(--gold)}
+.chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.chip small{font-weight:400;opacity:.8}
+.listing{display:flex;flex-direction:column}
+.listing .where{color:var(--gold-ink);font-weight:600;font-size:.95rem;margin:0 0 6px}
+.listing > p{flex:1}
+.sample{display:inline-block;border:1px dashed var(--slate);color:var(--slate);font-size:.8rem;font-weight:600;padding:1px 8px;border-radius:3px;margin-bottom:10px;align-self:flex-start}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--gold-2);border:1px dashed var(--gold);border-radius:3px;padding:3px 10px;letter-spacing:.05em}
+.copy{font:600 .9rem var(--sans);background:none;border:0;color:var(--gold-2);text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:0}
+.listing .btn{margin-top:16px;text-align:center}
+.aff{color:var(--slate);font-size:.88rem;margin-top:8px}
+.embed-slot{margin-top:16px;border:1px dashed var(--rule);padding:14px;color:var(--slate);font-size:.94rem}
+.bench{border:1px dashed var(--gold);background:var(--white);padding:28px}
+.bench-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 22px;margin:22px 0 16px}
+.bench-grid .full{grid-column:1/-1}
+.bench label{display:block;font-weight:600;font-size:.97rem;margin-bottom:6px}
+.bench input[type=text],.bench input[type=url],.bench select{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--rule);border-radius:3px;background:var(--navy);color:var(--ink)}
+.bench .out{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92rem;background:var(--navy);border:1px solid var(--rule);padding:12px 14px;overflow-wrap:anywhere;margin-top:18px}
+.bench .status{color:var(--gold-2);min-height:1.6em;margin:10px 0 0}
+.bench td.url{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9rem;overflow-wrap:anywhere;min-width:260px}
+@media (max-width:900px){.bench-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="GTCPA home"><img src="GTCPA Logo_Tr3b.png" alt="GTCPA, Garrett Tedeman CPA LLC" width="150" height="44"></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul class="menu" id="menu"><li><a href="services.html">Services</a></li><li><a href="workshops.html">Workshops</a></li><li><a href="coaching.html">Coaching</a></li><li><a href="work.html">Work samples</a></li><li><a href="partners.html" aria-current="page">Partners</a></li><li><a class="btn small" href="connect.html">Book a call</a></li></ul>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero page-hero"><div class="wrap">
+  <p class="crumb">Local partners</p>
+  <h1>Businesses we recommend where we work.</h1>
+  <p class="lead">Independent businesses across the New York metro area, Palm Beach County and downtown Chicago. We feature them in our videos and social posts, and they feature us.</p>
+  <p class="note" style="margin-top:26px"><b>Disclosure:</b> some links and codes on this page are affiliate links. If you buy through them, Garrett Tedeman, CPA LLC may earn a commission at no extra cost to you. Each one is marked.</p>
+</div></section>
+
+<section class="band white" id="listings"><div class="wrap">
+  <div class="intro"><h2>Partner listings</h2><p>Every listing below is a sample. Names, offers and codes are placeholders until a partner agreement is in place.</p></div>
+  <div class="filters" id="filters" role="group" aria-label="Filter by area"></div>
+  <div class="grid-3" id="partnerGrid"></div>
+  <p class="note" style="margin-top:30px"><b>Featured in Palm Beach County:</b> Robert Tedeman, HVAC and building maintenance, with tool picks for A/C, plumbing and electrical work. <a class="textlink" href="partner-robert.html">See Robert's page</a></p>
+</div></section>
+
+<section class="band" id="offers"><div class="wrap">
+  <div class="intro"><h2>GTCPA sessions partners can share</h2><p>Partners promote these with their own tagged link or code. Checkout is a placeholder until a store is chosen.</p></div>
+  <div class="grid-3" id="offerGrid"></div>
+</div></section>
+
+<section class="band white"><div class="wrap">
+  <div class="intro"><h2>How cross-promotion works</h2></div>
+  <ol class="steps">
+    <li><h3>We feature your business</h3><p>A listing on this page with your offer, plus mentions in our video and social content for your area.</p></li>
+    <li><h3>You get a tagged link or code</h3><p>Sales and bookings that come through it are tracked to you, so both sides can see what the promotion produced.</p></li>
+    <li><h3>Referrals are rewarded both ways</h3><p>Sample term: partners earn 20% on GTCPA coaching and class bookings they refer. Your offer to our audience is yours to set.</p></li>
+  </ol>
+</div></section>
+
+<!-- PREVIEW ONLY: delete this whole section before publishing -->
+<section class="band" id="bench"><div class="wrap">
+  <div class="bench">
+    <p class="kicker">Preview only. Delete this section before publishing.</p>
+    <h2>Affiliate link test bench</h2>
+    <p class="sub">Paste the link a platform gives you (Payhip, Blink.store, or a partner's own program), pick the listing and apply. The listing's button and code update straight away so you can click through and check that the sale is attributed. Changes stay in this browser only.</p>
+    <div class="bench-grid">
+      <div><label for="bListing">Listing</label><select id="bListing"></select></div>
+      <div><label for="bCode">Promo code shown on the card (optional)</label><input id="bCode" type="text" autocomplete="off" placeholder="GTCPA10"></div>
+      <div class="full"><label for="bUrl">Destination or affiliate link</label><input id="bUrl" type="url" autocomplete="off" placeholder="The full link from the affiliate dashboard, starting with https://"></div>
+      <div><label for="bParam">Extra tracking parameter name (optional)</label><input id="bParam" type="text" autocomplete="off" placeholder="ref"></div>
+      <div><label for="bValue">Extra tracking parameter value</label><input id="bValue" type="text" autocomplete="off" placeholder="GTCPA"></div>
+    </div>
+    <label class="choice" for="bUtm"><input id="bUtm" type="checkbox" checked> Add utm_source=tedemancpa, utm_medium=partner-page, utm_campaign=&lt;listing id&gt;</label>
+    <div class="btn-row" style="margin-top:16px">
+      <button class="btn small" id="bApply" type="button">Apply to listing</button>
+      <button class="btn ghost small" id="bCopy" type="button">Copy final link</button>
+      <button class="btn ghost small" id="bReset" type="button">Reset all listings</button>
+    </div>
+    <div class="out" id="bOut">The final link appears here.</div>
+    <p class="status" id="bStatus" role="status"></p>
+    <h3 style="margin-top:22px">Incoming referral code</h3>
+    <p class="sub" style="margin-top:8px">A visitor arriving at <span class="code" style="border:0;padding:0">partners.html?ref=CODE</span> has that code carried onto every GTCPA booking link on this page. Detected now: <b id="refNow">none</b>.</p>
+    <div class="table-scroll" style="margin-top:18px"><table class="table">
+      <thead><tr><th scope="col">Listing</th><th scope="col">Code</th><th scope="col">Current link</th></tr></thead>
+      <tbody id="linkTable"></tbody>
+    </table></div>
+  </div>
+</div></section>
+<!-- END PREVIEW ONLY -->
+
+<section class="closing"><div class="wrap"><h2>Run a business in one of these areas?</h2><p>Send a short note about what you offer and where. If it is a fit for our audience, we will set up a listing and a tagged link.</p><div class="btn-row"><a class="btn" href="connect.html?interest=general#inquiry">Ask about a partner listing</a><a class="btn ghost" data-link="linkedin" href="#">Message on LinkedIn</a></div></div></section>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><h3>Garrett Tedeman, CPA LLC</h3><p>Finance AI enablement and SAP S/4HANA Finance consulting. Serving the New York metro area, working with teams across the U.S. and remotely worldwide.</p><p>Member of SAP® PartnerEdge® Open Ecosystem: Build.</p></div>
+      <div><h3>Work together</h3><ul><li><a href="services.html">Service packages</a></li><li><a href="workshops.html">Workshops and classes</a></li><li><a href="coaching.html">1-on-1 coaching</a></li><li><a href="work.html">Work samples and credentials</a></li></ul></div>
+      <div><h3>Get in touch</h3><ul><li><a href="connect.html">Book a call or send a note</a></li><li><a data-link="linkedin" href="https://www.linkedin.com/in/tedemancpa">LinkedIn</a></li><li><a data-link="toptal" href="#">Hire through Toptal</a></li><li><a href="connect.html#support">Buy me a coffee</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 Garrett Tedeman, CPA LLC</span><span>Affiliate disclosure: Garrett Tedeman, CPA LLC may receive a commission or referral fee from businesses listed on this page. Listings are promotional and are not accounting, tax or financial advice.</span></div>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script>
+(function(){
+/* ---------- Edit listings here. One object per card. ---------- */
+var AREAS = [
+  {id:"ny",  label:"New York Metro"},
+  {id:"pb",  label:"Palm Beach County"},
+  {id:"chi", label:"Downtown Chicago"}
+];
+var PARTNERS = [
+  {id:"ny-cowork",   area:"ny",  place:"Flatiron, Manhattan",      title:"Coworking and meeting rooms",  desc:"Day passes and bookable rooms for client meetings.",           offer:"10% off a day pass",             code:"GTCPA10",    url:"https://example.com/"},
+  {id:"ny-portrait", area:"ny",  place:"Midtown, Manhattan",       title:"Business portrait photography", desc:"Headshots and team photos for LinkedIn and company sites.",   offer:"$25 off a headshot session",     code:"GTCPA25",    url:"https://example.com/"},
+  {id:"ny-coffee",   area:"ny",  place:"Williamsburg, Brooklyn",   title:"Coffee roaster",                desc:"Small-batch beans, shipped or picked up at the roastery.",    offer:"Free shipping on a first order", code:"GTCPASHIP",  url:"https://example.com/"},
+  {id:"ny-print",    area:"ny",  place:"Downtown Brooklyn",        title:"Print and signage studio",      desc:"Business cards, banners and event signage, fast turnaround.", offer:"15% off a first print order",    code:"GTCPA15",    url:"https://example.com/"},
+  {id:"ny-catering", area:"ny",  place:"Astoria, Queens",          title:"Catering for team lunches",     desc:"Office lunch trays and event catering across the boroughs.",  offer:"10% off orders over $150",       code:"GTCPALUNCH", url:"https://example.com/"},
+  {id:"ny-fitness",  area:"ny",  place:"Long Island City, Queens", title:"Fitness studio",                desc:"Small-group classes before and after the workday.",           offer:"First class free",               code:"GTCPAFIT",   url:"https://example.com/"},
+  {id:"pb-dining",   area:"pb",  place:"West Palm Beach",          title:"Waterfront restaurant",         desc:"Dinner on the Intracoastal, private room for groups.",        offer:"Complimentary appetizer",        code:"GTCPAWPB",   url:"https://example.com/"},
+  {id:"pb-charter",  area:"pb",  place:"Lake Worth Beach",         title:"Boat charter",                  desc:"Half-day charters for small groups and client outings.",      offer:"$50 off a half-day charter",     code:"GTCPA50",    url:"https://example.com/"},
+  {id:"chi-private", area:"chi", place:"The Loop",                 title:"Private dining room",           desc:"Rooms for 8 to 30 near the financial district.",              offer:"Room fee waived Mon to Wed",     code:"GTCPALOOP",  url:"https://example.com/"}
+];
+/* GTCPA's own offers. To use a Blink.store embedded checkout, paste the snippet
+   Blink gives you into the matching <div class="embed-slot"> (search this file for the slot id). */
+var OFFERS = [
+  {id:"gt-single",   title:"Single coaching session",  desc:"One 60-minute call and a written summary of what was decided or fixed.",         cta:"Book a session",  url:"connect.html?interest=coaching#inquiry"},
+  {id:"gt-pack",     title:"Five-session pack",         desc:"Five sessions used within three months, with short email follow-ups between them.", cta:"Ask about the pack", url:"connect.html?interest=coaching#inquiry"},
+  {id:"gt-workshop", title:"Workshop or in-person class", desc:"Small-group sessions for finance teams, in the New York metro area or online.", cta:"Ask about a class", url:"connect.html?interest=workshop#inquiry"}
+];
+/* ---------------------------------------------------------------- */
+
+var ALL = PARTNERS.concat(OFFERS), STORE_KEY = "gtcpa-partner-links", DEFAULTS = {};
+ALL.forEach(function(x){ DEFAULTS[x.id] = {url:x.url, code:x.code || ""}; });
+function loadSaved(){ try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch(e){ return {}; } }
+function save(o){ try { localStorage.setItem(STORE_KEY, JSON.stringify(o)); } catch(e){} }
+var saved = loadSaved();
+ALL.forEach(function(x){ if (saved[x.id]) { x.url = saved[x.id].url; if (saved[x.id].code) x.code = saved[x.id].code; } });
+
+function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+function areaLabel(id){ return AREAS.filter(function(a){ return a.id === id; })[0].label; }
+
+/* Incoming ?ref=CODE is carried onto GTCPA booking links. */
+var incomingRef = "";
+try { incomingRef = (new URLSearchParams(location.search).get("ref") || "").replace(/[^A-Za-z0-9_-]/g, "").slice(0, 40); } catch(e){}
+function withRef(url){
+  if (!incomingRef) return url;
+  try { var u = new URL(url, location.href); u.searchParams.set("ref", incomingRef); return u.toString(); } catch(e){ return url; }
+}
+function external(url){ return /^https?:/i.test(url); }
+
+var activeArea = "all";
+function renderFilters(){
+  document.getElementById("filters").innerHTML = [{id:"all", label:"All areas"}].concat(AREAS).map(function(a){
+    var n = a.id === "all" ? PARTNERS.length : PARTNERS.filter(function(p){ return p.area === a.id; }).length;
+    return '<button class="chip" type="button" data-area="' + a.id + '" aria-pressed="' + (a.id === activeArea) + '">' + esc(a.label) + ' <small>' + n + '</small></button>';
+  }).join("");
+}
+function codeRow(x){
+  return x.code ? '<li><b>Code</b> <span class="code">' + esc(x.code) + '</span> <button class="copy" type="button" data-copy="' + esc(x.code) + '">Copy</button></li>' : '';
+}
+function renderPartners(){
+  document.getElementById("partnerGrid").innerHTML = PARTNERS.filter(function(p){ return activeArea === "all" || p.area === activeArea; }).map(function(p){
+    return '<article class="panel listing">' +
+      '<span class="sample">Sample listing</span>' +
+      '<p class="where">' + esc(areaLabel(p.area)) + ' · ' + esc(p.place) + '</p>' +
+      '<h3>' + esc(p.title) + '</h3><p>' + esc(p.desc) + '</p>' +
+      '<ul class="meta"><li><b>Offer</b> ' + esc(p.offer) + '</li>' + codeRow(p) + '</ul>' +
+      '<a class="btn small" href="' + esc(p.url) + '" target="_blank" rel="sponsored noopener">Visit partner</a>' +
+      '<span class="aff">Affiliate link. GTCPA may earn a commission.</span></article>';
+  }).join("");
+}
+function renderOffers(){
+  document.getElementById("offerGrid").innerHTML = OFFERS.map(function(o){
+    var ext = external(o.url) ? ' target="_blank" rel="noopener"' : '';
+    return '<article class="panel listing">' +
+      '<span class="sample">Sample offer</span>' +
+      '<h3>' + esc(o.title) + '</h3><p>' + esc(o.desc) + '</p>' +
+      (o.code ? '<ul class="meta">' + codeRow(o) + '</ul>' : '') +
+      '<div class="embed-slot" id="embed-' + o.id + '">Embedded checkout goes here (slot <b>embed-' + o.id + '</b>).</div>' +
+      '<a class="btn small" href="' + esc(withRef(o.url)) + '"' + ext + '>' + esc(o.cta) + '</a></article>';
+  }).join("");
+}
+function renderTable(){
+  var t = document.getElementById("linkTable"); if (!t) return;
+  t.innerHTML = ALL.map(function(x){ return '<tr><th scope="row">' + esc(x.id) + '</th><td>' + esc(x.code || "") + '</td><td class="url">' + esc(x.url) + '</td></tr>'; }).join("");
+}
+function renderAll(){ renderFilters(); renderPartners(); renderOffers(); renderTable(); }
+
+function copyText(text, done){
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(false); });
+  else done(false);
+}
+document.addEventListener("click", function(e){
+  var chip = e.target.closest(".chip");
+  if (chip) { activeArea = chip.getAttribute("data-area"); renderFilters(); renderPartners(); return; }
+  var cp = e.target.closest("[data-copy]");
+  if (cp) copyText(cp.getAttribute("data-copy"), function(ok){ cp.textContent = ok ? "Copied" : "Select and copy"; setTimeout(function(){ cp.textContent = "Copy"; }, 1500); });
+});
+
+renderAll();
+
+/* Test bench (skipped automatically once the preview section is deleted) */
+var pickList = document.getElementById("bListing");
+if (!pickList) return;
+pickList.innerHTML = ALL.map(function(x){ return '<option value="' + x.id + '">' + esc(x.id + " · " + x.title) + '</option>'; }).join("");
+var statusEl = document.getElementById("bStatus"), outEl = document.getElementById("bOut"), lastLink = "";
+if (incomingRef) document.getElementById("refNow").textContent = incomingRef;
+
+function buildLink(id){
+  var raw = document.getElementById("bUrl").value.trim();
+  if (!raw) throw new Error("Paste a destination link first.");
+  var u;
+  try { u = new URL(raw); } catch(e){ throw new Error("That link is not a full web address. Start it with https://"); }
+  if (u.protocol !== "https:" && u.protocol !== "http:") throw new Error("Use an http or https link.");
+  var k = document.getElementById("bParam").value.trim(), v = document.getElementById("bValue").value.trim();
+  if (k && v) u.searchParams.set(k, v);
+  if (document.getElementById("bUtm").checked) {
+    u.searchParams.set("utm_source", "tedemancpa");
+    u.searchParams.set("utm_medium", "partner-page");
+    u.searchParams.set("utm_campaign", id);
+  }
+  return u.toString();
+}
+document.getElementById("bApply").addEventListener("click", function(){
+  var id = pickList.value;
+  try {
+    var link = buildLink(id), item = ALL.filter(function(x){ return x.id === id; })[0], code = document.getElementById("bCode").value.trim();
+    item.url = link; if (code) item.code = code;
+    saved[id] = {url:item.url, code:item.code || ""}; save(saved);
+    lastLink = link; outEl.textContent = link; renderAll();
+    statusEl.textContent = "Applied to " + id + ". Click its button above to test the link.";
+  } catch(err){ statusEl.textContent = err.message; }
+});
+document.getElementById("bCopy").addEventListener("click", function(){
+  if (!lastLink) { statusEl.textContent = "Apply a link first."; return; }
+  copyText(lastLink, function(ok){ statusEl.textContent = ok ? "Link copied." : "Copy was blocked. Select the link text above and copy it."; });
+});
+document.getElementById("bReset").addEventListener("click", function(){
+  ALL.forEach(function(x){ x.url = DEFAULTS[x.id].url; if (DEFAULTS[x.id].code) x.code = DEFAULTS[x.id].code; else delete x.code; });
+  saved = {}; save(saved); lastLink = ""; outEl.textContent = "The final link appears here.";
+  renderAll(); statusEl.textContent = "All listings reset to the sample links.";
+});
+})();
+</script>
+</body>
+</html>

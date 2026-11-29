@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#06152d">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Book an intro call with Garrett Tedeman, request a sample pack, send an inquiry, or support the practice.">
+<title>Book a call, request samples, or say thanks | Garrett Tedeman, CPA LLC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="GTCPA home"><img src="GTCPA Logo_Tr3b.png" alt="GTCPA, Garrett Tedeman CPA LLC" width="150" height="44"></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul class="menu" id="menu"><li><a href="services.html">Services</a></li><li><a href="workshops.html">Workshops</a></li><li><a href="coaching.html">Coaching</a></li><li><a href="work.html">Work samples</a></li><li><a class="btn small" href="connect.html">Book a call</a></li></ul>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero page-hero"><div class="wrap">
+  <p class="crumb">Connect</p>
+  <h1>Pick the way that suits you.</h1>
+  <p class="lead">Book time, send a note, ask for samples, or just say thanks for something useful. Every message is read by a person.</p>
+</div></section>
+
+<section class="band white" id="book"><div class="wrap">
+  <div class="ways">
+    <div class="panel"><h3>Intro call</h3><p>Thirty minutes, no charge. Talk through your situation and find out whether a package, workshop or session fits.</p><div class="btn-row"><a class="btn" data-link="booking" href="#">Choose a time</a></div></div>
+    <div class="panel"><h3>LinkedIn</h3><p>The fastest way to reach Garrett directly. Connection requests with a line of context get a reply first.</p><div class="btn-row"><a class="btn ghost" data-link="linkedin" href="#">Message on LinkedIn</a></div></div>
+    <div class="panel"><h3>Toptal</h3><p>Already a Toptal client? Garrett is in the Toptal network and can be engaged through your existing agreement.</p><div class="btn-row"><a class="btn ghost" data-link="toptal" href="#">View Toptal profile</a></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="inquiry"><div class="wrap">
+  <div class="intro"><h2>Send a note or request a sample pack</h2><p>Use this for package questions, workshop dates, coaching sessions and sample requests. Expect a reply within two business days.</p></div>
+  <form class="form" name="inquiry" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="company-site">
+    <input type="hidden" name="form-name" value="inquiry">
+    <p class="hp"><label>Leave this empty <input name="company-site" tabindex="-1" autocomplete="off"></label></p>
+    <div><label for="name">Name</label><input id="name" name="name" required autocomplete="name"></div>
+    <div><label for="email">Work email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+    <div><label for="org">Organization <span class="hint">(optional)</span></label><input id="org" name="organization" autocomplete="organization"></div>
+    <div><label for="interest">What is this about?</label>
+      <select id="interest" name="interest">
+        <option value="general">General question</option>
+        <option value="readiness">Finance AI Readiness Review</option>
+        <option value="pilot">Agentic Workflow Pilot</option>
+        <option value="r2r">Record-to-Report Process Review</option>
+        <option value="planning">FP&amp;A and SAC Planning</option>
+        <option value="advisor">Advisor on Call</option>
+        <option value="workshop">Workshop or in-person class</option>
+        <option value="coaching">1-on-1 coaching or troubleshooting</option>
+        <option value="subcontract">Subcontract role for a consulting firm</option>
+        <option value="samples">Send me a sample pack</option>
+        <option value="swag">Swag interest</option>
+      </select></div>
+    <div class="full"><label for="msg">Your message <span class="hint">A sentence or two is plenty. Please leave out confidential details.</span></label><textarea id="msg" name="message" required></textarea></div>
+    <div class="full"><button class="btn" type="submit">Send message</button></div>
+  </form>
+</div></section>
+
+<section class="band white"><div class="wrap">
+  <div class="grid-2">
+    <div><h2>What is in a sample pack</h2><p class="sub">Redacted examples of real deliverable formats, sent as PDF, so you can judge the quality before a call.</p></div>
+    <ul class="checks">
+      <li>Excerpt of a Finance AI readiness report</li>
+      <li>One-page call sheet from a meeting prep pack</li>
+      <li>One-page value pitch summary</li>
+      <li>Agent requirements document and fit-gap sample</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band navy" id="support"><div class="wrap">
+  <div class="grid-2">
+    <div><h2>Found a video or a tip useful?</h2><p style="color:#c3cddd;margin-top:14px;max-width:48ch">The videos, templates and LinkedIn posts are free. If one saved you an afternoon, a coffee is a nice way to say so, and it funds the next one.</p><div class="btn-row"><a class="btn" data-link="coffee" href="#">Buy me a coffee</a></div></div>
+    <div><h3 style="color:#fff">GTCPA desk gear</h3><p style="color:#c3cddd;margin-top:10px">A small run of logo items is being planned for workshop attendees and clients. Tell us which you would use and you will hear when they are ready.</p><div class="btn-row"><a class="btn ghost" href="connect.html?interest=swag#inquiry">Register interest</a></div></div>
+  </div>
+  <div class="swag" style="margin-top:34px">
+    <figure><svg viewBox="0 0 300 240" role="img" aria-label="Close-week mug mock-up"><rect x="70" y="50" width="130" height="130" rx="10" fill="#f3f5f8"/><path d="M200 80h18a28 28 0 0 1 0 56h-18" fill="none" stroke="#f3f5f8" stroke-width="14"/><rect x="82" y="88" width="106" height="52" rx="4" fill="#06152d"/><image href="GTCPA Logo_Tr3b.png" x="88" y="96" width="94" height="36" preserveAspectRatio="xMidYMid meet"/></svg><figcaption>Close-week mug<span>Concept</span></figcaption></figure>
+    <figure><svg viewBox="0 0 300 240" role="img" aria-label="Ledger notebook mock-up"><rect x="80" y="36" width="140" height="170" rx="6" fill="#06152d" stroke="#e9b847" stroke-width="3"/><rect x="80" y="36" width="14" height="170" fill="#e9b847"/><image href="GTCPA Logo_Tr3b.png" x="104" y="92" width="106" height="40" preserveAspectRatio="xMidYMid meet"/></svg><figcaption>Ledger notebook<span>Concept</span></figcaption></figure>
+    <figure><svg viewBox="0 0 300 240" role="img" aria-label="Laptop sticker mock-up"><circle cx="150" cy="120" r="80" fill="#06152d" stroke="#f3f5f8" stroke-width="8"/><image href="GTCPA Logo_Tr3b.png" x="92" y="96" width="116" height="48" preserveAspectRatio="xMidYMid meet"/></svg><figcaption>Laptop sticker<span>Concept</span></figcaption></figure>
+    <figure><svg viewBox="0 0 300 240" role="img" aria-label="Workshop tote mock-up"><path d="M110 80c0-56 80-56 80 0" fill="none" stroke="#f3f5f8" stroke-width="9"/><path d="M72 80h156l-12 130H84z" fill="#f3f5f8"/><rect x="100" y="118" width="100" height="48" rx="4" fill="#06152d"/><image href="GTCPA Logo_Tr3b.png" x="106" y="126" width="88" height="32" preserveAspectRatio="xMidYMid meet"/></svg><figcaption>Workshop tote<span>Concept</span></figcaption></figure>
+  </div>
+</div></section>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><h3>Garrett Tedeman, CPA LLC</h3><p>Finance AI enablement and SAP S/4HANA Finance consulting. Serving the New York metro area, working with teams across the U.S. and remotely worldwide.</p><p>Member of SAP® PartnerEdge® Open Ecosystem: Build.</p></div>
+      <div><h3>Work together</h3><ul><li><a href="services.html">Service packages</a></li><li><a href="workshops.html">Workshops and classes</a></li><li><a href="coaching.html">1-on-1 coaching</a></li><li><a href="work.html">Work samples and credentials</a></li></ul></div>
+      <div><h3>Get in touch</h3><ul><li><a href="connect.html">Book a call or send a note</a></li><li><a data-link="linkedin" href="https://www.linkedin.com/in/tedemancpa">LinkedIn</a></li><li><a data-link="toptal" href="#">Hire through Toptal</a></li><li><a href="connect.html#support">Buy me a coffee</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 Garrett Tedeman, CPA LLC</span><span>SAP, SAP S/4HANA, SAP Analytics Cloud and Joule are trademarks of SAP SE. This site is not affiliated with or endorsed by the firms and vendors it mentions.</span></div>
+  </div>
+</footer>
+<dialog class="lightbox" aria-label="Enlarged sample"><img src="" alt=""><form method="dialog"><button class="btn small">Close</button></form></dialog>
+<script src="site.js"></script>
+</body>
+</html>

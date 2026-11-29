@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#06152d">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Robert Tedeman, HVAC and building maintenance in Palm Beach County, with the tools for A/C, plumbing and electrical work in South Florida.">
+<title>Robert Tedeman, HVAC and maintenance | Garrett Tedeman, CPA LLC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+/* Page-only additions. Everything else comes from site.css. */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{font:600 1rem var(--sans);color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:999px;padding:8px 16px;cursor:pointer}
+.chip:hover{border-color:var(--gold)}
+.chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.chip small{font-weight:400;opacity:.8}
+.listing{display:flex;flex-direction:column}
+.listing .where{color:var(--gold-ink);font-weight:600;font-size:.95rem;margin:0 0 6px}
+.listing > p{flex:1}
+.sample{display:inline-block;border:1px dashed var(--slate);color:var(--slate);font-size:.8rem;font-weight:600;padding:1px 8px;border-radius:3px;margin-bottom:10px;align-self:flex-start}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--gold-2);border:1px dashed var(--gold);border-radius:3px;padding:3px 10px;letter-spacing:.05em}
+.copy{font:600 .9rem var(--sans);background:none;border:0;color:var(--gold-2);text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:0}
+.listing .btn{margin-top:16px;text-align:center}
+.aff{color:var(--slate);font-size:.88rem;margin-top:8px}
+.embed-slot{margin-top:16px;border:1px dashed var(--rule);padding:14px;color:var(--slate);font-size:.94rem}
+.bench{border:1px dashed var(--gold);background:var(--white);padding:28px}
+.bench-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 22px;margin:22px 0 16px}
+.bench-grid .full{grid-column:1/-1}
+.bench label{display:block;font-weight:600;font-size:.97rem;margin-bottom:6px}
+.bench input[type=text],.bench input[type=url],.bench select{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--rule);border-radius:3px;background:var(--navy);color:var(--ink)}
+.bench .out{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92rem;background:var(--navy);border:1px solid var(--rule);padding:12px 14px;overflow-wrap:anywhere;margin-top:18px}
+.bench .status{color:var(--gold-2);min-height:1.6em;margin:10px 0 0}
+.bench td.url{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9rem;overflow-wrap:anywhere;min-width:260px}
+@media (max-width:900px){.bench-grid{grid-template-columns:1fr}}
+.ph{position:relative;display:grid;place-items:center;text-align:center;background:var(--navy-2);border:2px dashed var(--rule);color:var(--slate);font-size:.95rem;padding:16px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ph code{display:block;color:var(--gold-2);font-size:.88rem;margin-top:4px}
+.ph.loaded{border-style:solid;border-color:var(--gold)}
+.ph.loaded span{display:none}
+.portrait.ph{border-radius:50%;border-width:4px}
+.portrait.ph.loaded{border-color:var(--gold)}
+.jobshot .ph{height:320px}
+.toolimg{display:block;width:100%;height:170px;object-fit:contain;background:#fff;margin-bottom:14px}
+.picknote{border-left:3px solid var(--rule);padding-left:12px;color:var(--slate);font-style:italic;font-size:.95rem;margin-top:12px}
+.brandline{color:var(--gold-ink);font-weight:600;font-size:.95rem;margin:0 0 6px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="GTCPA home"><img src="GTCPA Logo_Tr3b.png" alt="GTCPA, Garrett Tedeman CPA LLC" width="150" height="44"></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul class="menu" id="menu"><li><a href="services.html">Services</a></li><li><a href="workshops.html">Workshops</a></li><li><a href="coaching.html">Coaching</a></li><li><a href="work.html">Work samples</a></li><li><a href="partners.html" aria-current="page">Partners</a></li><li><a class="btn small" href="connect.html">Book a call</a></li></ul>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero page-hero"><div class="wrap hero-grid">
+  <div>
+  <p class="crumb"><a href="partners.html">Local partners</a> · Palm Beach County</p>
+  <h1>Robert Tedeman: HVAC and building maintenance in South Florida.</h1>
+  <p class="lead">More than 12 years keeping air conditioning, plumbing and electrical systems running through Florida sun and heat. This page pairs the work he does with the tools for it.</p>
+  <p class="note" style="margin-top:26px"><b>Disclosure:</b> Robert is Garrett Tedeman's brother. Tool links on this page are affiliate links: if you buy through them, we may earn a commission at no extra cost to you. Tool makers named here do not sponsor or endorse this page.</p>
+  </div>
+  <!-- Photo slot: save Robert's portrait in this folder as robert-portrait.jpg and it appears here -->
+  <div class="portrait ph" data-photo><img src="robert-portrait.jpg" alt="Robert Tedeman"><span>Photo of Robert<code>robert-portrait.jpg</code></span></div>
+</div></section>
+
+<section class="band white" id="work"><div class="wrap">
+  <div class="intro"><h2>What Robert works on</h2><p>Sample descriptions. What Robert offers to the public, and under which license, is to be confirmed with him before this page goes live.</p></div>
+  <div class="grid-3">
+    <div class="panel listing"><span class="sample">Sample</span><h3>Air conditioning</h3><p>Systems that run nearly year-round: diagnosing units that will not cool, clearing condensate drains, checking capacitors, contactors and refrigerant-side faults.</p></div>
+    <div class="panel listing"><span class="sample">Sample</span><h3>Plumbing</h3><p>Leaks, fixtures, valves and water heaters, plus the drain and condensate lines that tie plumbing to the A/C system.</p></div>
+    <div class="panel listing"><span class="sample">Sample</span><h3>Electrical</h3><p>Tracing faults on equipment circuits, testing voltage and continuity, and replacing controls, disconnects and components.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="photos"><div class="wrap">
+  <div class="intro"><h2>On the job</h2><p>Photo slots. Save each photo in the site folder under the file name shown and it replaces the placeholder.</p></div>
+  <div class="gallery two">
+    <figure class="shot jobshot"><div class="ph" data-photo><img src="robert-job-1.jpg" alt="Robert servicing an air conditioning unit"><span>Robert at work on an A/C unit<code>robert-job-1.jpg</code></span></div><figcaption>Caption for photo 1<span>Where and what the job was.</span></figcaption></figure>
+    <figure class="shot jobshot"><div class="ph" data-photo><img src="robert-job-2.jpg" alt="Robert using one of the featured tools"><span>Robert using one of the featured tools<code>robert-job-2.jpg</code></span></div><figcaption>Caption for photo 2<span>Which tool, and what it is doing.</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band white" id="tools"><div class="wrap">
+  <div class="intro"><h2>Tool picks for the work</h2><p>Every card is a sample. Product choices, Robert's notes and retailer links are placeholders until he confirms what he uses and recommends.</p></div>
+  <div class="filters" id="filters" role="group" aria-label="Filter by tool type"></div>
+  <div class="grid-3" id="partnerGrid"></div>
+</div></section>
+
+<section class="band" id="local"><div class="wrap">
+  <div class="intro"><h2>Robert's preferred local services</h2><p>Palm Beach County businesses Robert uses and recommends. Sample entries until he names them and each business agrees to a listing.</p></div>
+  <div class="grid-3">
+    <div class="panel listing"><span class="sample">Sample listing</span><p class="brandline">Palm Beach County</p><h3>HVAC parts supplier</h3><p>Counter service for capacitors, contactors, motors and filters.</p><p class="picknote">Robert's note goes here, in his own words.</p></div>
+    <div class="panel listing"><span class="sample">Sample listing</span><p class="brandline">Palm Beach County</p><h3>Plumbing supply house</h3><p>Fittings, valves and water heater parts, with staff who know the local codes.</p><p class="picknote">Robert's note goes here, in his own words.</p></div>
+    <div class="panel listing"><span class="sample">Sample listing</span><p class="brandline">Palm Beach County</p><h3>Electrical supply counter</h3><p>Breakers, disconnects, wire and conduit for equipment circuits.</p><p class="picknote">Robert's note goes here, in his own words.</p></div>
+  </div>
+</div></section>
+
+<section class="band white"><div class="wrap">
+  <div class="intro"><h2>How the tool links work</h2></div>
+  <ol class="steps">
+    <li><h3>Robert picks the tool</h3><p>Each pick comes with his own note on what he uses it for and what to watch for.</p></li>
+    <li><h3>The link goes to a retailer</h3><p>Milwaukee and Klein Tools are sold through retailers, so each button carries a tagged link to a store that stocks the tool.</p></li>
+    <li><h3>A purchase earns a commission</h3><p>The retailer pays a small percentage on tracked sales. The price you pay is the same.</p></li>
+  </ol>
+</div></section>
+
+<!-- PREVIEW ONLY: delete this whole section before publishing -->
+<section class="band" id="bench"><div class="wrap">
+  <div class="bench">
+    <p class="kicker">Preview only. Delete this section before publishing.</p>
+    <h2>Affiliate link test bench</h2>
+    <p class="sub">Paste the link a platform gives you (Payhip, Blink.store, or a partner's own program), pick the listing and apply. The listing's button and code update straight away so you can click through and check that the sale is attributed. Changes stay in this browser only.</p>
+    <div class="bench-grid">
+      <div><label for="bListing">Listing</label><select id="bListing"></select></div>
+      <div><label for="bCode">Promo code shown on the card (optional)</label><input id="bCode" type="text" autocomplete="off" placeholder="GTCPA10"></div>
+      <div class="full"><label for="bUrl">Destination or affiliate link</label><input id="bUrl" type="url" autocomplete="off" placeholder="The full link from the affiliate dashboard, starting with https://"></div>
+      <div><label for="bParam">Extra tracking parameter name (optional)</label><input id="bParam" type="text" autocomplete="off" placeholder="ref"></div>
+      <div><label for="bValue">Extra tracking parameter value</label><input id="bValue" type="text" autocomplete="off" placeholder="GTCPA"></div>
+    </div>
+    <label class="choice" for="bUtm"><input id="bUtm" type="checkbox" checked> Add utm_source=tedemancpa, utm_medium=partner-page, utm_campaign=&lt;listing id&gt;</label>
+    <div class="btn-row" style="margin-top:16px">
+      <button class="btn small" id="bApply" type="button">Apply to listing</button>
+      <button class="btn ghost small" id="bCopy" type="button">Copy final link</button>
+      <button class="btn ghost small" id="bReset" type="button">Reset all listings</button>
+    </div>
+    <div class="out" id="bOut">The final link appears here.</div>
+    <p class="status" id="bStatus" role="status"></p>
+    <h3 style="margin-top:22px">Incoming referral code</h3>
+    <p class="sub" style="margin-top:8px">A visitor arriving at <span class="code" style="border:0;padding:0">partner-robert.html?ref=CODE</span> has that code carried onto the contact link on this page. Detected now: <b id="refNow">none</b>.</p>
+    <div class="table-scroll" style="margin-top:18px"><table class="table">
+      <thead><tr><th scope="col">Listing</th><th scope="col">Code</th><th scope="col">Current link</th></tr></thead>
+      <tbody id="linkTable"></tbody>
+    </table></div>
+  </div>
+</div></section>
+<!-- END PREVIEW ONLY -->
+
+<section class="closing"><div class="wrap"><h2>Have a question for Robert?</h2><p>Send a short note about the system or the tool you are asking about and we will pass it along.</p><div class="btn-row"><a class="btn" id="askRobert" href="connect.html?interest=general#inquiry">Send a note</a><a class="btn ghost" href="partners.html">All local partners</a></div></div></section>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><h3>Garrett Tedeman, CPA LLC</h3><p>Finance AI enablement and SAP S/4HANA Finance consulting. Serving the New York metro area, working with teams across the U.S. and remotely worldwide.</p><p>Member of SAP® PartnerEdge® Open Ecosystem: Build.</p></div>
+      <div><h3>Work together</h3><ul><li><a href="services.html">Service packages</a></li><li><a href="workshops.html">Workshops and classes</a></li><li><a href="coaching.html">1-on-1 coaching</a></li><li><a href="work.html">Work samples and credentials</a></li></ul></div>
+      <div><h3>Get in touch</h3><ul><li><a href="connect.html">Book a call or send a note</a></li><li><a data-link="linkedin" href="https://www.linkedin.com/in/tedemancpa">LinkedIn</a></li><li><a data-link="toptal" href="#">Hire through Toptal</a></li><li><a href="connect.html#support">Buy me a coffee</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 Garrett Tedeman, CPA LLC</span><span>Affiliate disclosure: links on this page may earn a commission. MILWAUKEE, PACKOUT, M18, M12 and FUEL are trademarks of Milwaukee Electric Tool Corporation. Klein Tools is a trademark of Klein Tools, Inc. This page is not affiliated with or endorsed by either company.</span></div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll("[data-photo] img").forEach(function(img){
+  function ok(){ img.parentNode.classList.add("loaded"); }
+  function bad(){ img.remove(); }
+  if (img.complete) { img.naturalWidth ? ok() : bad(); }
+  else { img.addEventListener("load", ok); img.addEventListener("error", bad); }
+});
+</script>
+<script src="site.js"></script>
+<script>
+(function(){
+/* ---------- Edit tool picks here. One object per card. ----------
+   Optional product photo: add  img:"file-name.jpg"  to a card. Use images the retailer's affiliate program supplies, or your own photos. */
+var AREAS = [
+  {id:"storage",  label:"Storage"},
+  {id:"cordless", label:"Cordless"},
+  {id:"sockets",  label:"Sockets and ratchets"},
+  {id:"electrical", label:"Electrical"}
+];
+var PARTNERS = [
+  {id:"mke-drawer",   area:"storage",  place:"Milwaukee", title:"PACKOUT 3-Drawer Tool Box",        desc:"Drawers for hand tools and meters that stack and lock with the rest of the system in a service van.", offer:"Storage", url:"https://example.com/"},
+  {id:"mke-organizer",area:"storage",  place:"Milwaukee", title:"PACKOUT Organizer",                desc:"Weather-sealed bins for fittings, capacitors, fuses and other small parts.",                         offer:"Storage", url:"https://example.com/"},
+  {id:"mke-battrack", area:"storage",  place:"Milwaukee", title:"PACKOUT M18 Battery Rack",         desc:"Clip-in battery storage on the side of the stack.",                                                  offer:"Storage", url:"https://example.com/"},
+  {id:"mke-m18drill", area:"cordless", place:"Milwaukee", title:"M18 FUEL drill/driver",            desc:"The main drill for mounting equipment, drilling for line sets and driving fasteners.",              offer:"Cordless", url:"https://example.com/"},
+  {id:"mke-m12drill", area:"cordless", place:"Milwaukee", title:"M12 FUEL drill/driver",            desc:"A smaller driver for panels, covers and tight spaces such as attics and air handler closets.",      offer:"Cordless", url:"https://example.com/"},
+  {id:"mke-sockets",  area:"sockets",  place:"Milwaukee", title:"Ratchet and socket set",           desc:"Hand ratchet and sockets for equipment fasteners, in a case that fits the storage stack.",          offer:"Sockets and ratchets", url:"https://example.com/"},
+  {id:"mke-ratchet",  area:"sockets",  place:"Milwaukee", title:"M12 FUEL cordless ratchet",        desc:"Powered ratchet for fasteners where there is no room to swing a handle.",                           offer:"Sockets and ratchets", url:"https://example.com/"},
+  {id:"kln-meter",    area:"electrical", place:"Klein Tools", title:"Digital multimeter",           desc:"Voltage, continuity and capacitance checks when diagnosing A/C and control circuits.",             offer:"Electrical", url:"https://example.com/"},
+  {id:"kln-tester",   area:"electrical", place:"Klein Tools", title:"Non-contact voltage tester",   desc:"A quick first check for live voltage before opening equipment.",                                   offer:"Electrical", url:"https://example.com/"},
+  {id:"kln-stripper", area:"electrical", place:"Klein Tools", title:"Wire stripper and cutter",     desc:"Stripping and cutting control and power wiring.",                                                  offer:"Electrical", url:"https://example.com/"},
+  {id:"kln-drivers",  area:"electrical", place:"Klein Tools", title:"Insulated screwdriver set",    desc:"Insulated drivers for terminals and disconnects.",                                                 offer:"Electrical", url:"https://example.com/"}
+];
+var OFFERS = [];
+/* ---------------------------------------------------------------- */
+
+var ALL = PARTNERS.concat(OFFERS), STORE_KEY = "gtcpa-robert-links", DEFAULTS = {};
+ALL.forEach(function(x){ DEFAULTS[x.id] = {url:x.url, code:x.code || ""}; });
+function loadSaved(){ try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch(e){ return {}; } }
+function save(o){ try { localStorage.setItem(STORE_KEY, JSON.stringify(o)); } catch(e){} }
+var saved = loadSaved();
+ALL.forEach(function(x){ if (saved[x.id]) { x.url = saved[x.id].url; if (saved[x.id].code) x.code = saved[x.id].code; } });
+
+function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+function areaLabel(id){ return AREAS.filter(function(a){ return a.id === id; })[0].label; }
+
+/* Incoming ?ref=CODE is carried onto GTCPA booking links. */
+var incomingRef = "";
+try { incomingRef = (new URLSearchParams(location.search).get("ref") || "").replace(/[^A-Za-z0-9_-]/g, "").slice(0, 40); } catch(e){}
+function withRef(url){
+  if (!incomingRef) return url;
+  try { var u = new URL(url, location.href); u.searchParams.set("ref", incomingRef); return u.toString(); } catch(e){ return url; }
+}
+function external(url){ return /^https?:/i.test(url); }
+
+var activeArea = "all";
+function renderFilters(){
+  document.getElementById("filters").innerHTML = [{id:"all", label:"All tools"}].concat(AREAS).map(function(a){
+    var n = a.id === "all" ? PARTNERS.length : PARTNERS.filter(function(p){ return p.area === a.id; }).length;
+    return '<button class="chip" type="button" data-area="' + a.id + '" aria-pressed="' + (a.id === activeArea) + '">' + esc(a.label) + ' <small>' + n + '</small></button>';
+  }).join("");
+}
+function codeRow(x){
+  return x.code ? '<li><b>Code</b> <span class="code">' + esc(x.code) + '</span> <button class="copy" type="button" data-copy="' + esc(x.code) + '">Copy</button></li>' : '';
+}
+function renderPartners(){
+  document.getElementById("partnerGrid").innerHTML = PARTNERS.filter(function(p){ return activeArea === "all" || p.area === activeArea; }).map(function(p){
+    return '<article class="panel listing">' +
+      '<span class="sample">Sample pick</span>' +
+      (p.img ? '<img class="toolimg" src="' + esc(p.img) + '" alt="' + esc(p.place + ' ' + p.title) + '">' : '') +
+      '<p class="brandline">' + esc(p.place) + ' · ' + esc(areaLabel(p.area)) + '</p>' +
+      '<h3>' + esc(p.title) + '</h3><p>' + esc(p.desc) + '</p>' +
+      '<p class="picknote">Robert\'s note goes here, in his own words.</p>' +
+      (p.code ? '<ul class="meta">' + codeRow(p) + '</ul>' : '') +
+      '<a class="btn small" href="' + esc(p.url) + '" target="_blank" rel="sponsored noopener">Check price at retailer</a>' +
+      '<span class="aff">Affiliate link. We may earn a commission.</span></article>';
+  }).join("");
+}
+function renderOffers(){
+  var ask = document.getElementById("askRobert"); if (ask) ask.href = withRef("connect.html?interest=general#inquiry");
+  var og = document.getElementById("offerGrid"); if (!og) return;
+  og.innerHTML = OFFERS.map(function(o){
+    var ext = external(o.url) ? ' target="_blank" rel="noopener"' : '';
+    return '<article class="panel listing">' +
+      '<span class="sample">Sample offer</span>' +
+      '<h3>' + esc(o.title) + '</h3><p>' + esc(o.desc) + '</p>' +
+      (o.code ? '<ul class="meta">' + codeRow(o) + '</ul>' : '') +
+      '<div class="embed-slot" id="embed-' + o.id + '">Embedded checkout goes here (slot <b>embed-' + o.id + '</b>).</div>' +
+      '<a class="btn small" href="' + esc(withRef(o.url)) + '"' + ext + '>' + esc(o.cta) + '</a></article>';
+  }).join("");
+}
+function renderTable(){
+  var t = document.getElementById("linkTable"); if (!t) return;
+  t.innerHTML = ALL.map(function(x){ return '<tr><th scope="row">' + esc(x.id) + '</th><td>' + esc(x.code || "") + '</td><td class="url">' + esc(x.url) + '</td></tr>'; }).join("");
+}
+function renderAll(){ renderFilters(); renderPartners(); renderOffers(); renderTable(); }
+
+function copyText(text, done){
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(false); });
+  else done(false);
+}
+document.addEventListener("click", function(e){
+  var chip = e.target.closest(".chip");
+  if (chip) { activeArea = chip.getAttribute("data-area"); renderFilters(); renderPartners(); return; }
+  var cp = e.target.closest("[data-copy]");
+  if (cp) copyText(cp.getAttribute("data-copy"), function(ok){ cp.textContent = ok ? "Copied" : "Select and copy"; setTimeout(function(){ cp.textContent = "Copy"; }, 1500); });
+});
+
+renderAll();
+
+/* Test bench (skipped automatically once the preview section is deleted) */
+var pickList = document.getElementById("bListing");
+if (!pickList) return;
+pickList.innerHTML = ALL.map(function(x){ return '<option value="' + x.id + '">' + esc(x.id + " · " + x.title) + '</option>'; }).join("");
+var statusEl = document.getElementById("bStatus"), outEl = document.getElementById("bOut"), lastLink = "";
+if (incomingRef) document.getElementById("refNow").textContent = incomingRef;
+
+function buildLink(id){
+  var raw = document.getElementById("bUrl").value.trim();
+  if (!raw) throw new Error("Paste a destination link first.");
+  var u;
+  try { u = new URL(raw); } catch(e){ throw new Error("That link is not a full web address. Start it with https://"); }
+  if (u.protocol !== "https:" && u.protocol !== "http:") throw new Error("Use an http or https link.");
+  var k = document.getElementById("bParam").value.trim(), v = document.getElementById("bValue").value.trim();
+  if (k && v) u.searchParams.set(k, v);
+  if (document.getElementById("bUtm").checked) {
+    u.searchParams.set("utm_source", "tedemancpa");
+    u.searchParams.set("utm_medium", "partner-page");
+    u.searchParams.set("utm_campaign", id);
+  }
+  return u.toString();
+}
+document.getElementById("bApply").addEventListener("click", function(){
+  var id = pickList.value;
+  try {
+    var link = buildLink(id), item = ALL.filter(function(x){ return x.id === id; })[0], code = document.getElementById("bCode").value.trim();
+    item.url = link; if (code) item.code = code;
+    saved[id] = {url:item.url, code:item.code || ""}; save(saved);
+    lastLink = link; outEl.textContent = link; renderAll();
+    statusEl.textContent = "Applied to " + id + ". Click its button above to test the link.";
+  } catch(err){ statusEl.textContent = err.message; }
+});
+document.getElementById("bCopy").addEventListener("click", function(){
+  if (!lastLink) { statusEl.textContent = "Apply a link first."; return; }
+  copyText(lastLink, function(ok){ statusEl.textContent = ok ? "Link copied." : "Copy was blocked. Select the link text above and copy it."; });
+});
+document.getElementById("bReset").addEventListener("click", function(){
+  ALL.forEach(function(x){ x.url = DEFAULTS[x.id].url; if (DEFAULTS[x.id].code) x.code = DEFAULTS[x.id].code; else delete x.code; });
+  saved = {}; save(saved); lastLink = ""; outEl.textContent = "The final link appears here.";
+  renderAll(); statusEl.textContent = "All listings reset to the sample links.";
+});
+})();
+</script>
